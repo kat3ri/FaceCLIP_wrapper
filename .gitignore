@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.venv/
+venv/
+.env
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Checkpoints / big files
+models/
+**/models/
+*.pt
+*.ckpt
+*.safetensors
+
+# Hugging Face caches
+cache/
+.huggingface/
+huggingface/
+
+# Outputs
+outputs/
+*.png
+*.jpg
+*.webp
